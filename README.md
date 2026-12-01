@@ -1,7 +1,7 @@
 # progetto_repository
 Tracciamento del mio prototipo digitale per il corso di _Informatica per i Beni Culturali/ Digital Humanity_
 
-Protitipo sulle **immagini delle moda** creato con _CollenctionBuilder_
+Protitipo sulle **immagini della moda nelle riviste storiche italiane** creato con _CollenctionBuilder_
 
 **Ilaria Bucci** matr. n. 0001222090
 
