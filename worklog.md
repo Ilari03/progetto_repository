@@ -12,9 +12,23 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain)
 
-### -12-26
-- creazione della _tabella dei metadati (csv)_ in confronto con il Dublin Core su google sheets
+### 01-12-26
+- creazione della _moda_tabella_metadata (csv)_ in confronto con il Dublin Core su google sheets
 1. ho creato la tabella su google sheet
 2. ho selezionato i metadati di interesse sull'immagine, confrontando con i metadati nel google sheets template di CollectionBuilder e spiegando i rispettivi valori per chiarire la tabella dei dati
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane, quindi la lingua è per tutte l'italiano
-4. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub 
+  
+
+### 01-12-26
+- creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati
+- per le rispettive immagini della moda ho riempito i campi con i valori corrispondenti alle colonne:
+  1. per i campi in cui il valore non è conosciuto ho inserito N/A (not avaiable)
+  2. per i campi nella colonna _colore_ il valore B/N significa "bianco e nero" per le immagini non a colori
+  3. ho colorato i valori uguali per eseguire la successiva normalizzazione attraverso le relazioni
+- creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati
+  4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli "immagine", "type", "rivista", "luogo"
+  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
+  
+### -12-26
+1. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub
+2. ho scaricato e importato il file **diagramma E/R per progetto esame** e **moda_tabella_dati.csv** su GitHub
