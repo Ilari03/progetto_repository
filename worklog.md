@@ -32,4 +32,4 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 ### -12-26
 1. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub
 2. ho scaricato e importato il file **diagramma E/R per progetto esame** e **moda_tabella_dati.csv** su GitHub
-3. ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dalla Biblioteca Centrale Nazionale di Roma, ed entrambe hanno CC0, ed io ho citato nella tabella dei dati in _source_ l'URL del proprietario per citare l'attribuzione da cui ho preso il materiale che mi serve
+3. ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dalla Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione
