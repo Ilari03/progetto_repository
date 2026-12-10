@@ -28,7 +28,10 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
 - creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati
  4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli "immagine", "type", "rivista", "luogo"
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
-  
+
+### -12-26
+Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder
+
 ### -12-26
 1. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub
 2. ho scaricato e importato il file **diagramma E/R per progetto esame** e **moda_tabella_dati.csv** su GitHub
