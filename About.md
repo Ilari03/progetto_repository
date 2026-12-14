@@ -1,1 +1,11 @@
-1
+# Le immagini della moda
+
+Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento? 
+
+Lo _stile_ e il _gusto_ della moda che si evolve in base all'arte e al volere degli spettatori e degli artisti che catturano l'attimo attraverso la macchina fotografica o l'illustrazione.
+
+Il sito seleziona le immagini della _moda italiana_ prelevandole dalle pagine delle riviste Dea e Lidel, permettendo una ricerca mirata, veloce e immediata.
+
+In mancanza di una catalogazione specifica ed esclusiva sulle _immagini della moda_, questo sito si propone proprio questo: mostrare la selezione senza dover aprire e sfogliare l'intera rivista, escludendo le immagini non interessate per la ricerca.
+
+L'**obiettivo** è permettere uno studio basato sul confronto, l'evoluzione e il cambiamento dello stile in maniera approfondita e senza distrazioni, adatta per chiunque sia curioso: studenti, appassionati, catalogatori, esperti di moda e design, professori e ricercatori.
