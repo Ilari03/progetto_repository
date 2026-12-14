@@ -31,6 +31,9 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
  4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli _immagine_, _type_, _rivista_, _luogo_
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
+### 14-12-26
+Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve
+
 ### -12-26
 Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
 
