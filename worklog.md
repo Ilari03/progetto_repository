@@ -40,11 +40,9 @@ L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di ve
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
 ### 14-12-26
-Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
-Ho aggiunto e sistemato le varie parti del README.md che danno le informazioni sul mio progetto.
-
-### -12-26
-Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
+- Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
+- Ho aggiunto e sistemato le varie parti del README.md che danno le informazioni sul mio progetto.
+- Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
 
 ### -12-26
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
