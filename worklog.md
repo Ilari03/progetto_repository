@@ -7,7 +7,7 @@ Il progetto è stato svolto singolarmente.
 - compilazione del file _README.md_ che verrà aggiornato man mano
 - creazione del _worklog_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta
 
-Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste.
+Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste. Il titolo è: **Le immagini della moda**
 
 La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento?_** Durante il laboratorio di moda le professoresse hanno detto che non esiste un catalogo di studio specifico sulle immagini della moda quindi ho pensato potesse essere utile permettere ai ricercatori di avere una visione _diretta, semplice e veloce_ solo sulle immagini, prelevate dalla riviste, della moda senza doverle andare a ricercare sfogliando ogni singola pagina della rivista presa in esame.  (Altre domande di ricerca a cui è utile il mio prototipo digitale: come si evolve lo stile, come cambia la visione della figura femminile nella moda, confrontare illustrazioni di artisti con fotografie). Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottocento.
 
