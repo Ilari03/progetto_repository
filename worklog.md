@@ -1,5 +1,5 @@
-# Worklog 
-Worklog per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_
+# Worklog e mini DMP
+Worklog e Data Menagement Plan per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_
 Il progetto è stato svolto singolarmente.
 
 ### 01-12-26
@@ -10,6 +10,7 @@ Il progetto è stato svolto singolarmente.
 Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste. Il titolo è: **Le immagini della moda**
 
 La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento?_** Durante il laboratorio di moda le professoresse hanno detto che non esiste un catalogo di studio specifico sulle immagini della moda quindi ho pensato potesse essere utile permettere ai ricercatori di avere una visione _diretta, semplice e veloce_ solo sulle immagini, prelevate dalla riviste, della moda senza doverle andare a ricercare sfogliando ogni singola pagina della rivista presa in esame.  (Altre domande di ricerca a cui è utile il mio prototipo digitale: come si evolve lo stile, come cambia la visione della figura femminile nella moda, confrontare illustrazioni di artisti con fotografie). Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottocento.
+L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
 
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain)
