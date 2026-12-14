@@ -1,5 +1,6 @@
 # Worklog 
 Worklog per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_
+Il progetto è stato svolto singolarmente.
 
 ### 01-12-26
 - creazione del mio _repository_ per i file del mio progetto d'esame basato sul template GitHub template repository for CollectionBuilder
