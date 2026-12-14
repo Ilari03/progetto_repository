@@ -6,6 +6,6 @@ Lo _stile_ e il _gusto_ della moda che si evolve in base all'arte e al volere de
 
 Il sito seleziona le immagini della _moda italiana_ prelevandole dalle pagine delle riviste Dea e Lidel, permettendo una ricerca mirata, veloce e immediata. Sono fotografie in bianco e nero di fotografi o illustrazioni realizzate da artisti, tra cui il celebre Renè Gruau, che mostrano abiti femminili e maschili per qualsiasi occasione.
 
-In mancanza di una catalogazione specifica ed esclusiva sulle _immagini della moda_, questo sito si propone proprio questo: mostrare la selezione senza dover aprire e sfogliare l'intera rivista, escludendo le immagini non interessate per la ricerca.
+In mancanza di una catalogazione specifica ed esclusiva sulle _immagini della moda_, questo sito si propone proprio di mostrare la selezione senza che l'interlocutore debba cercare, aprire e sfogliare l'intera rivista, escludendo le immagini non interessate per l'analisi.
 
 L'**obiettivo** è permettere uno studio basato sul confronto, l'evoluzione e il cambiamento dello stile in maniera approfondita e senza distrazioni, adatta per chiunque sia curioso: studenti, appassionati, catalogatori, esperti di moda e design, professori e ricercatori.
