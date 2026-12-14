@@ -1,6 +1,6 @@
 # Le immagini della moda
 
-Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento? 
+Come cambia la rappresentazione degli abiti della moda nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento? 
 
 Lo _stile_ e il _gusto_ della moda che si evolve in base all'arte e al volere degli spettatori e degli artisti che catturano l'attimo attraverso la macchina fotografica o l'illustrazione.
 
