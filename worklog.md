@@ -34,12 +34,14 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
 ### 14-12-26
-Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve
+Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
+Ho aggiunto e sistemato le varie parti del README.md che danno le informazioni sul mio progetto.
 
 ### -12-26
 Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
 
 ### -12-26
-1. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub
-2. ho scaricato e importato il file **diagramma E/R per progetto esame** e **moda_tabella_dati.csv** su GitHub
+- ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
+- ho scaricato e importato il file **diagramma E/R per progetto esame** in e **moda_tabella_dati.csv** su GitHub in 
+- creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
