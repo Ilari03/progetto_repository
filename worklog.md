@@ -11,9 +11,10 @@ Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezio
 
 La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento?_** 
 
-L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea magistrale, si è constatato che non esiste un vero e proprio catalogo specifico sulle immagini della moda per la ricerca. Ho pensato potesse essere utile permettere ai ricercatori di avere una visione _diretta, semplice e veloce_ solo sulle immagini, prelevate dalla riviste, della moda senza doverle andare a ricercare sfogliando ogni singola pagina della rivista presa in esame sia dal vivo che dal digitale.   
+L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea magistrale, si è constatato che non esiste un vero e proprio catalogo specifico sulle immagini della moda per la ricerca. Ho pensato potesse essere utile permettere ai ricercatori di avere una visione _diretta, semplice e veloce_ solo sulle immagini, prelevate dalla riviste, della moda senza doverle andare a ricercare sfogliando ogni singola pagina della rivista presa in esame sia dal vivo che dal digitale. (l'immagine riporta informazioni di dove è stata prelevata, cioè l'anagrafica della rivista, quindi la ricerca è completa)
 
 (Altre possibili domande di ricerca a cui è utile il mio prototipo digitale: come si evolve lo stile? come cambia la visione della figura femminile nella moda? è possibile confrontare illustrazioni di artisti con fotografie?). Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottocento e con altre riviste del Novecento italiano. Nel mio caso mi sono focalizzata solo sul caso specifico delle riviste Dea e Lidel.
+
 L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
 
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal
