@@ -4,7 +4,7 @@ Come cambia la rappresentazione degli abiti della moda nelle fotografie e nelle 
 
 Lo _stile_ e il _gusto_ della moda che si evolve in base all'arte e al volere degli spettatori e degli artisti che catturano l'attimo attraverso la macchina fotografica o l'illustrazione.
 
-Il sito seleziona le immagini della _moda italiana_ prelevandole dalle pagine delle riviste Dea e Lidel, permettendo una ricerca mirata, veloce e immediata.
+Il sito seleziona le immagini della _moda italiana_ prelevandole dalle pagine delle riviste Dea e Lidel, permettendo una ricerca mirata, veloce e immediata. Sono fotografie in bianco e nero di fotografi o illustrazioni realizzate da artisti, tra cui il celebre Renè Gruau, che mostrano abiti femminili e maschili per qualsiasi occasione.
 
 In mancanza di una catalogazione specifica ed esclusiva sulle _immagini della moda_, questo sito si propone proprio questo: mostrare la selezione senza dover aprire e sfogliare l'intera rivista, escludendo le immagini non interessate per la ricerca.
 
