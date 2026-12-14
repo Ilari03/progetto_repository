@@ -20,17 +20,19 @@ La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle f
   
 ### 01-12-26
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati
-- ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dalla Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione
+- ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dalla Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
+- **AMSHistorica**: libero accesso
+- **Biblioteca Centrale Nazionale di Roma**: libero accesso ma citando attribuzione (l'ho citata nella tabella con le colonne _source_, _relation_ e _rights_ )
 - per le rispettive immagini della moda ho riempito i campi con i valori corrispondenti alle colonne:
 1. per i campi in cui il valore non è conosciuto ho inserito N/A (not avaiable)
 2. per i campi nella colonna _colore_ il valore B/N significa "bianco e nero" per le immagini non a colori
 3.  ho colorato i valori uguali per eseguire la successiva normalizzazione attraverso le relazioni
 - creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati
- 4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli "immagine", "type", "rivista", "luogo"
+ 4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli _immagine_, _type_, _rivista_, _luogo_
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
 ### -12-26
-Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder
+Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
 
 ### -12-26
 1. ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub
