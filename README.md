@@ -1,16 +1,23 @@
-# progetto_repository
-Tracciamento del mio prototipo digitale per il corso di _Informatica per i Beni Culturali/ Digital Humanity_
-
-Protitipo sulle **immagini della moda nelle riviste storiche italiane** creato con _CollenctionBuilder_
-
-**Ilaria Bucci** matr. n. 0001222090
-
-Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'arte**
+# Le immagini della moda. (progetto_repository)
+## Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento? 
+Tracciamento del mio prototipo digitale per il corso di _Informatica per i Beni Culturali/ Digital Humanity_. Protitipo sulle **immagini della moda nelle riviste storiche italiane** creato con _CollenctionBuilder_
 
 Creato il **01-12-2026**
+## Fonti
+Le immagini e i relativi dati sono stati presi da: AMSHistorica dell'Università di Bologna https://historica.unibo.it/home e Biblioteca Nazionale Centrale di Roma http://digitale.bnc.roma.sbn.it/tecadigitale/
+## Metodi e strumenti
+Ricerca delle immagini relative alla moda, oggetto della domanda di ricerca formulata. Realizzo una tabella per i metadati e i dati su Google Sheets ricavando le informazioni dai link citati nelle fonti. per i vari _id_ ho usato identificatori di autorità usando Wikidata, Nuovo Soggettario e Geonames.org. Per la realizzazione del Diagramma E/R ho utilizzato draw.io. 
+Tutti gli strumenti sono stati salvati su google drive, scaricati e riordinati nelle cartelle di riferimento du GitHub.
+Nel file _worklog.md_ ho annotato ogni passo della progettazione del mio prototipo digitale, il percorso, i cambiamenti e l'evoluzione.
+## Credits
+**Ilaria Bucci** 
 
+matr. n. 0001222090
+
+e-mail: ilaria.bucci10@studio.unibo.it
+
+Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'arte**
 ## Licence and rights
-
 - Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Code: See the `LICENSE` file.
 - Metadata: CC0
