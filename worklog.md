@@ -1,5 +1,6 @@
 # Worklog e mini DMP
 Worklog e Data Menagement Plan per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_
+
 Il progetto è stato svolto singolarmente.
 
 ### 01-12-26
@@ -46,6 +47,7 @@ L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di ve
 
 ### -12-26
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
-- ho scaricato e importato il file **diagramma E/R per progetto esame** in e **moda_tabella_dati.csv** su GitHub in 
+- ho scaricato e importato il file **diagramma E/R per progetto esame** in e **moda_tabella_dati.csv** su GitHub in
+- ho raccolto le immagini in formato .jpeg e le ho caricate in
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
