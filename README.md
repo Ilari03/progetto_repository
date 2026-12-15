@@ -10,6 +10,8 @@ Ricerca delle immagini relative alla moda, oggetto della domanda di ricerca form
 Tutti gli strumenti sono stati salvati su google drive, scaricati e riordinati nelle cartelle di riferimento du GitHub.
 Nel file _worklog.md_ ho annotato ogni passo della progettazione del mio prototipo digitale, il percorso, i cambiamenti e l'evoluzione.
 Realizzo il mio sito come prototipo digitale con Collectionbuilder, modello scelto in base a una visione diretta, interattiva e semplice per la visione delle immagini scelte come oggetto della domanda di ricerca.
+
+Per ogni informazione fare riferimento al file **worklog-md**.
 ## Credits
 **Ilaria Bucci** 
 
