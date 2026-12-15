@@ -9,6 +9,7 @@ Le immagini e i relativi dati sono stati presi da: AMSHistorica dell'Università
 Ricerca delle immagini relative alla moda, oggetto della domanda di ricerca formulata. Realizzo una tabella per i metadati e i dati su Google Sheets ricavando le informazioni dai link citati nelle fonti. per i vari _id_ ho usato identificatori di autorità usando Wikidata, Nuovo Soggettario e Geonames.org. Per la realizzazione del Diagramma E/R ho utilizzato draw.io. 
 Tutti gli strumenti sono stati salvati su google drive, scaricati e riordinati nelle cartelle di riferimento du GitHub.
 Nel file _worklog.md_ ho annotato ogni passo della progettazione del mio prototipo digitale, il percorso, i cambiamenti e l'evoluzione.
+Realizzo il mio sito come prototipo digitale con Collectionbuilder, modello scelto in base a una visione diretta, interattiva e semplice per la visione delle immagini scelte come oggetto della domanda di ricerca.
 ## Credits
 **Ilaria Bucci** 
 
