@@ -29,4 +29,6 @@ Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'a
 ## DOI
 
 ## GenIA Disclosure
-Questo progetto digitale non è stato realizzato con il supporto dell'AI. Tutti i dati e la progettazione del prototipo sono stati eseguiti e raccolti su idea e iniziativa autonoma della sottoscritta. Per qualsiasi dubbio o conferma consultare i passaggi documentati del file worklog.md.
+Questo progetto digitale non è stato realizzato con il supporto dell'AI. 
+
+Tutti i dati e la progettazione del prototipo sono stati eseguiti e raccolti su idea e iniziativa autonoma della sottoscritta. Per qualsiasi dubbio o conferma consultare i passaggi documentati del file worklog.md.
