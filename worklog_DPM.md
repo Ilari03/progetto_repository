@@ -3,12 +3,16 @@ Worklog e Data Menagement Plan per il progetto d'esame in _Informatica dei Beni 
 
 Il progetto è stato svolto singolarmente.
 
+Last updated:
+
 ### 01-12-26
 - creazione del mio _repository_ per i file del mio progetto d'esame basato sul template GitHub template repository for CollectionBuilder.
 - compilazione del file _README.md_ che verrà aggiornato man mano
 - creazione del _worklog_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta
 
-Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste. Il titolo è: **Le immagini della moda**
+Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste. 
+
+Il nome del progetto è: **Le immagini della moda**
 
 La domanda di ricerca è: **_Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento?_** 
 
@@ -29,9 +33,9 @@ L'oggetto di ricerca: 15 immagini (formato: .jpeg, volume: ), che mostrano solo 
   
 ### 01-12-26
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati
-- ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dalla Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
-- **AMSHistorica**: libero accesso
-- **Biblioteca Centrale Nazionale di Roma**: libero accesso ma citando attribuzione (l'ho citata nella tabella con le colonne _source_, _relation_ e _rights_ )
+- RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dal sito della Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
+- **AMSHistorica**: libero accesso ed utilizzo
+- **Biblioteca Centrale Nazionale di Roma**: libero accesso ed utilizzo ma citando attribuzione (l'ho citata nella tabella con le colonne _source_, _relation_ e _rights_ )
 - per le rispettive immagini della moda ho riempito i campi con i valori corrispondenti alle colonne:
 1. per i campi in cui il valore non è conosciuto ho inserito N/A (not avaiable)
 2. per i campi nella colonna _colore_ il valore B/N significa "bianco e nero" per le immagini non a colori
