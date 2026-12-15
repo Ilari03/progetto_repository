@@ -11,7 +11,7 @@ Tutti gli strumenti sono stati salvati su google drive, scaricati e riordinati n
 Nel file _worklog.md_ ho annotato ogni passo della progettazione del mio prototipo digitale, il percorso, i cambiamenti e l'evoluzione.
 Realizzo il mio sito come prototipo digitale con Collectionbuilder, modello scelto in base a una visione diretta, interattiva e semplice per la visione delle immagini scelte come oggetto della domanda di ricerca.
 
-Per qualsiasi informazione o bisogno di chiarimenti fare riferimento al file **worklog_md**.
+Per qualsiasi informazione o bisogno di chiarimenti fare riferimento al file **worklog.md**.
 ## Credits
 **Ilaria Bucci** 
 
@@ -27,3 +27,6 @@ Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'a
 - Images and other third-party material belong to their holders,
   see the relevant section. (specificate anche nel file _worklog.md_ nella sezione in data _01-12-2026_)
 ## DOI
+
+## GenIA Disclosure
+Questo progetto digitale non è stato realizzato con il supporto dell'AI. Tutti i dati e la progettazione del prototipo sono stati eseguiti e raccolti su idea e iniziativa autonoma della sottoscritta. Per qualsiasi dubbio o conferma consultare i passaggi documentati del file worklog.md.
