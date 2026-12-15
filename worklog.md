@@ -16,7 +16,7 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
 
 (Altre possibili domande di ricerca a cui è utile il mio prototipo digitale: come si evolve lo stile? come cambia la visione della figura femminile nella moda? è possibile confrontare illustrazioni di artisti con fotografie?). Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottocento e con altre riviste del Novecento italiano. Nel mio caso mi sono focalizzata solo sul caso specifico delle riviste Dea e Lidel.
 
-L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
+L'oggetto di ricerca: 15 immagini (formato: .jpeg, volume: ), che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
 
 - aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain)
@@ -39,6 +39,9 @@ L'oggetto di ricerca: immagini in formato .jpeg, che mostrano solo la moda di ve
 - creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati
  4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli _immagine_, _type_, _rivista_, _luogo_
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
+
+### 15-12-26
+Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione autonoma e senza il supporto dell'IA per la progettazione del protitopo digitale.
 
 ### 14-12-26
 - Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
