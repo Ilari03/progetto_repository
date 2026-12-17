@@ -1,7 +1,7 @@
 # Worklog e mini DMP
 Worklog e Data Menagement Plan per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_
 
-Il progetto è stato svolto singolarmente.
+Il progetto è stato svolto singolarmente da **Ilaria Bucci**, matr. n. 0001222090, laurea magistrale in Beni archeologici, artistici e del paesaggio, curriculum: storico-artistico.
 
 Last updated:
 
@@ -20,9 +20,9 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
 
 (Altre possibili domande di ricerca a cui è utile il mio prototipo digitale: come si evolve lo stile? come cambia la visione della figura femminile nella moda? è possibile confrontare illustrazioni di artisti con fotografie?). Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottocento e con altre riviste del Novecento italiano. Nel mio caso mi sono focalizzata solo sul caso specifico delle riviste Dea e Lidel.
 
-L'oggetto di ricerca: 15 immagini (formato: .jpeg, volume: ), che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
+**L'oggetto di ricerca**: 16 immagini (formato: .jpeg, volume: ), che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità o informazione varia all'interno della rivista non viene contata perchè la ricerca è specifica solo su questo e deve saper selezionare l'oggetto di interesse.
 
-- aggiunta del file 'LICENSE' nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal
+- aggiunta del file **'LICENSE'** nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal. Tutti possono avere libero accesso al mio progetto.
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain)
 
 ### 01-12-26
