@@ -42,8 +42,6 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
 2. per i campi nella colonna _colore_ il valore B/N significa "bianco e nero" per le immagini non a colori
 3.  ho colorato i valori uguali per eseguire la successiva normalizzazione attraverso le relazioni
 - creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati
- 4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli _immagine_, _type_, _rivista_, _luogo_
- 5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
 ### 14-12-26
 - Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
