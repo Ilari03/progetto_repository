@@ -30,6 +30,7 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
 1. ho creato la tabella su google sheet
 2. ho selezionato i metadati di interesse sull'immagine, confrontando con i metadati nel google sheets template di CollectionBuilder e spiegando i rispettivi valori per chiarire la tabella dei dati
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane, quindi la lingua è per tutte l'italiano
+4. per il _subject_id_ ho scelto Wikidata perchè Nuovo Soggettario mi trovava meno risultati rispetto a _tema_id_ dove ho scelto di usare quest'ultimo
   
 ### 01-12-26
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati
