@@ -25,7 +25,7 @@ Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'a
 - Code: See the `LICENSE` file.
 - Metadata: CC0
 - Images and other third-party material belong to their holders,
-  see the relevant section. (specificate anche nel file _worklog.md_ nella sezione in data _01-12-2026_)
+  see the relevant section. (specificate anche nel file _worklog_DPM.md_ nella sezione in data _01-12-2026_)
 ## DOI
 
 ## GenIA Disclosure
