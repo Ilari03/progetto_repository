@@ -53,6 +53,8 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
 ### 15-12-26
 Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione autonoma e senza il supporto dell'IA per la progettazione del protitopo digitale.
 
+Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti disponibili: ho dovuto fare un lavoro di ricerca delle informazioni (dati) dopo aver stabilito di cosa avevo bisogno e come/dove cercarlo (metadati) ma la ricerca è ciò che so fare dalla mia formazione nella laurea triennale e perfezionata durante questa laurea magistrale. Per quanto riguarda la formulazione del progetto ho seguito le direttive fornite dal Professore nelle lezioni e le istruzioni di Collectionbuilder. Per realizzare le tabelle e il diagramma E/R tanta revisione e pazienza.
+
 ### -12-26
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
 - ho scaricato e importato il file **diagramma E/R per progetto esame** in e **moda_tabella_dati.csv** su GitHub in
