@@ -44,13 +44,13 @@ L'idea è nata perchè, durante il laboratorio di moda del mio corso di laurea m
  4. ho creato su google sheet stesso documento _moda_tabella_dati (csv)_ i fogli _immagine_, _type_, _rivista_, _luogo_
  5. ho creato un foglio sullo stesso documento il foglio "tabella_normalizzata"
 
-### 15-12-26
-Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione autonoma e senza il supporto dell'IA per la progettazione del protitopo digitale.
-
 ### 14-12-26
 - Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve.
 - Ho aggiunto e sistemato le varie parti del README.md che danno le informazioni sul mio progetto.
 - Ho corretto la due tabelle di dati e metadati aggiungendo/correggendo i campi obbligatori per Collectionbuilder, in seguito delle indicazioni della lezione 12: _filename_ e _format_. Gli altri li avevo già inseriti
+
+### 15-12-26
+Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione autonoma e senza il supporto dell'IA per la progettazione del protitopo digitale.
 
 ### -12-26
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
@@ -58,3 +58,4 @@ Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione a
 - ho raccolto le immagini in formato .jpeg e le ho caricate in
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
+Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
