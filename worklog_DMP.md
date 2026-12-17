@@ -8,7 +8,7 @@ Last updated:
 ### 01-12-26
 - creazione del mio _repository_ per i file del mio progetto d'esame basato sul template GitHub template repository for CollectionBuilder.
 - compilazione del file _README.md_ che verrà aggiornato man mano
-- creazione del _worklog_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta
+- creazione del _worklog_DMP_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta
 
 Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_ che riguardano il modo di vestirsi contenute nelle riviste. 
 
