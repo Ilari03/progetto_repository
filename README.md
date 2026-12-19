@@ -1,10 +1,12 @@
 # Le immagini della moda. (progetto_repository)
 ## Come cambia la rappresentazione degli abiti nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento? 
-Tracciamento del mio prototipo digitale per il corso di _Informatica per i Beni Culturali/ Digital Humanity_. Protitipo sulle **immagini della moda nelle riviste storiche italiane** creato con _CollenctionBuilder_
+Tracciamento del mio prototipo digitale per il corso di _Informatica per i Beni Culturali/ Digital Humanity_. Protitipo sulle **immagini della moda nelle riviste storiche italiane** creato con _CollenctionBuilder_ per dare una visione delle immagini in maniera interattiva e immediata.
+
+L'idea è nata perchè non esiste un vero e proprio catalogo specifico sulle immagini della moda per lo studio e la ricerca. Ho pensato potesse essere utile permettere ai ricercatori di avere una visione diretta, semplice e veloce solo sulle immagini, prelevate dalla riviste, della moda senza doverle andare a ricercare sfogliando ogni singola pagina della rivista presa in esame, sia dal vivo che dal digitale. (l'immagine riporta informazioni di dove è stata prelevata, cioè l'anagrafica della rivista, quindi la ricerca è completa e si può risalire alla fonte).
 
 Creato il **01-12-2026**
 ## Fonti
-Le immagini e i relativi dati sono stati presi da: AMSHistorica dell'Università di Bologna https://historica.unibo.it/home e Biblioteca Nazionale Centrale di Roma http://digitale.bnc.roma.sbn.it/tecadigitale/
+Le immagini e i relativi dati sono stati presi da: AMSHistorica dell'Università di Bologna (https://historica.unibo.it/home) e Biblioteca Nazionale Centrale di Roma (http://digitale.bnc.roma.sbn.it/tecadigitale/)
 ## Metodi e strumenti
 Ricerca delle immagini relative alla moda, oggetto della domanda di ricerca formulata. Realizzo una tabella per i metadati e i dati su Google Sheets ricavando le informazioni dai link citati nelle fonti. per i vari _id_ ho usato identificatori di autorità usando Wikidata, Nuovo Soggettario e Geonames.org. Per la realizzazione del Diagramma E/R ho utilizzato draw.io. 
 Tutti gli strumenti sono stati salvati su google drive, scaricati e riordinati nelle cartelle di riferimento du GitHub.
