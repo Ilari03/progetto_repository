@@ -61,8 +61,9 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 - ho scaricato e importato il file **mini_dmp.md** su Github e ho compilato la tabella
 
 ### 
+- ho scaricato e importato il file **diagramma E/R per progetto esame**
+- ho modificato i campi nel file _config.yml_
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
-- ho scaricato e importato il file **diagramma E/R per progetto esame** 
 - ho scaricato e importanto il file **moda_tabella_dati.csv** su GitHub in
 - ho raccolto le immagini in formato .jpeg e le ho caricate in
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
