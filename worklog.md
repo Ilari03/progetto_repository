@@ -59,11 +59,11 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 
 ### 19-12-26
 - ho scaricato e importato il file **mini_dmp.md** su Github e ho compilato la tabella
-
+- ho raccolto le immagini in formato .jpeg e le ho caricate in _objects_
+  
 ### 
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
 - ho scaricato e importanto il file **moda_tabella_dati.csv** su GitHub in
-- ho raccolto le immagini in formato .jpeg e le ho caricate in
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
 Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
