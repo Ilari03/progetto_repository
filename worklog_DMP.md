@@ -39,8 +39,10 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
 ### 01-12-26
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati.
 - RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dal sito della Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
-- **AMSHistorica**: libero accesso ed utilizzo
-- **Biblioteca Centrale Nazionale di Roma**: libero accesso ed utilizzo ma citando attribuzione (l'ho citata nella tabella con le colonne _source_, _relation_ e _rights_ )
+- **AMSHistorica**: [libero accesso ed utilizzo]  (https://historica.unibo.it/info/end-user-agreement)
+- **Biblioteca Centrale Nazionale di Roma**: [libero accesso ed utilizzo ma citando attribuzione] (http://digitale.bnc.roma.sbn.it/tecadigitale/licenzeuso)
+
+   L'attribuzione di ogni singolo oggetto digitale l'ho citata nella tabella con le colonne _source_, _relation_ e _rights_ 
 - per le rispettive immagini della moda ho riempito i campi con i valori corrispondenti alle colonne:
 1. per i campi in cui il valore non è conosciuto ho inserito N/A (not avaiable). Purtroppo anche se le riviste sono moderne non è possibile sempre avere accesso a tutti i dati e mancando una catalogazione non sono riuscita a verificarne altri
 2. per i campi nella colonna _colore_ il valore B/N significa "bianco e nero" per le immagini non a colori
