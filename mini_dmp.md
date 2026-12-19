@@ -29,7 +29,7 @@ Where the data lives during the project and after it. What happens if a source w
 - Code: See the `LICENSE` file.
 - Metadata: CC0
 - Images and other third-party material belong to their holders,
-  see the relevant section. (specificate anche nel file _worklog_DMP.md_ nella sezione in data _01-12-2026_)
+  see the relevant section. (specificate anche nel file _worklog.md_ nella sezione in data _01-12-2026_)
 
 ## 6. Who is responsible for what?
 Tutto il lavoro e sviluppo del progetto è stato eseguito dalla sottoscritta.
