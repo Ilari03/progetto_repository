@@ -9,17 +9,17 @@ Mini data management plan per il mio progetto, per informazioni più approfondit
 **Last updated:** _DD/MM/YYYY_
 
 ## 1. Which data will we use?
-Type: immagini digitali della moda delle riviste storiche italiane Dea e Lidel, tabelle di dati e matdati, diagramma E/R
-source: AMS Historica (https://historica.unibo.it/home) e Biblioteca Nazionale Centrale di Roma (http://digitale.bnc.roma.sbn.it/tecadigitale/) 
-volume: (how many items)
-format: tabelle in .csv con google sheets, immagini in .jpeg, diagramma E/R realizzato con draw.io
+Type: immagini digitali della moda delle riviste storiche italiane Dea e Lidel, tabelle di dati e metadati, diagramma E/R
+Source: AMS Historica (https://historica.unibo.it/home) e Biblioteca Nazionale Centrale di Roma (http://digitale.bnc.roma.sbn.it/tecadigitale/) 
+Volume: (how many items)
+Format: tabelle in .csv con google sheets, immagini in .jpeg, diagramma E/R realizzato con draw.io in immagine .jpeg.
 
 ## 2. How will we organise it?
-Tutto è stato conservato nel mio drive di google personale e nella cartella downloads del mio computer, poi disposto nelle apposite cartelle del mio GitHub repository _progetto_repository_. Per informazioni sul metodo di lavoro e organizzativo fare riferimento a tutti i passaggi descritti nel file _worklog_DMP.md_
+Tutto è stato conservato nel mio drive di google personale e nella cartella downloads del mio computer, poi disposto nelle apposite cartelle del mio GitHub repository _progetto_repository_. Per informazioni sul metodo di lavoro e organizzativo fare riferimento a tutti i passaggi descritti nel file _worklog.md_
 
 ## 3. How will we document it?
 Which metadata fields we record (see the lesson 05 draft fields) e seguono lo standard del _Dublin Core_. 
- README e worklog sono nel _progetto_repository_ su GitHub.
+README e worklog.md sono nel _progetto_repository_ su GitHub.
 
 ## 4. How will we preserve it?
 Where the data lives during the project and after it. What happens if a source website disappears. Who could pick the project up later (the afterlife).
@@ -37,4 +37,4 @@ Tutto il lavoro e sviluppo del progetto è stato eseguito dalla sottoscritta.
 ### GenAI disclosure
 Questo progetto digitale non è stato realizzato con il supporto dell'AI. 
 
-Tutti i dati e la progettazione del prototipo sono stati eseguiti e raccolti su idea e iniziativa autonoma della sottoscritta. Per qualsiasi dubbio o conferma consultare i passaggi documentati del file _worklog_DMP.md_.
+Tutti i dati e la progettazione del prototipo sono stati eseguiti e raccolti su idea e iniziativa autonoma della sottoscritta. Per qualsiasi dubbio o conferma consultare i passaggi documentati del file _worklog.md_.
