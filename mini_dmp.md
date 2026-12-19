@@ -1,6 +1,6 @@
 # Mini data management plan
 
-A data management plan is a living document: update it as the project changes. Two or three lines per question are enough.
+Mini data management plan per il mio progetto, per informazioni più approfondite vedere il file _worklog.md_
 
 **Project:** _Le immagini della moda._
 
