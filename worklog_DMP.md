@@ -38,7 +38,7 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
   
 ### 01-12-26
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati.
-- RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto, presi da AMS Historica e dal sito della Biblioteca Centrale Nazionale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
+- RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto tutti presi da AMS Historica e dal sito della Biblioteca Nazionale Centrale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
 - **AMSHistorica**: [libero accesso ed utilizzo]  (https://historica.unibo.it/info/end-user-agreement)
 - **Biblioteca Nazionale Centrale di Roma**: [libero accesso ed utilizzo ma citando attribuzione] (http://digitale.bnc.roma.sbn.it/tecadigitale/licenzeuso)
 
