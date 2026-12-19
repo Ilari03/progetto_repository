@@ -1,5 +1,5 @@
-# Worklog e mini DMP
-Worklog e Data Menagement Plan per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_.
+# Worklog 
+Worklog che integra il Data Menagement Plan per il progetto d'esame in _Informatica dei Beni Culturali/ Digital Umanity_.
 
 Il progetto è stato svolto singolarmente da **Ilaria Bucci**, matr. n. 0001222090, laurea magistrale in Beni archeologici, artistici e del paesaggio, curriculum: storico-artistico.
 
@@ -8,7 +8,7 @@ Last updated:
 ### 01-12-26
 - creazione del mio _repository_ per i file del mio progetto d'esame basato sul template GitHub template repository for CollectionBuilder.
 - compilazione del file _README.md_ che verrà aggiornato man mano.
-- creazione del _worklog_DMP.md_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta.
+- creazione del _worklog.md_ per tracciare le tappe di progettazione del mio prototipo digitale ogni volta.
 
 Ho deciso di fare il mio prototipo digitale sulla **moda** inteso come _collezione di immagini_, contenute in riviste di moda, che riguardano il modo di vestirsi.
 
@@ -59,6 +59,7 @@ Aggiunta del _IA disclosure_ nel file READ.ME per specificare la realizzazione a
 Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti disponibili: ho dovuto fare un lavoro di ricerca delle informazioni (dati) dopo aver stabilito di cosa avevo bisogno e come/dove cercarlo (metadati) ma la ricerca è ciò che so fare dalla mia formazione nella laurea triennale e perfezionata durante questa laurea magistrale. Per quanto riguarda la formulazione del progetto ho seguito le direttive fornite dal Professore nelle lezioni e le istruzioni di Collectionbuilder. Per realizzare le tabelle e il diagramma E/R tanta revisione e pazienza.
 
 ### -12-26
+- ho scaricato e importato il file **mini_dmp.md** su Github e ho compilato la tabella
 - ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
 - ho scaricato e importato il file **diagramma E/R per progetto esame** in
 - ho scaricato e importanto il file **moda_tabella_dati.csv** su GitHub in
