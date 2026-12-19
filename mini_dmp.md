@@ -1,4 +1,4 @@
-# Lesson 09 template: mini data management plan
+# Mini data management plan
 
 A data management plan is a living document: update it as the project changes. Two or three lines per question are enough.
 
