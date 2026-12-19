@@ -24,7 +24,7 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
 
 **L'oggetto di ricerca**: 25 immagini che mostrano solo la moda di vestirsi o indossare un abito. Tutto ciò che è pubblicità di altri oggetti o informazioni varie all'interno della rivista non viene contata perchè la ricerca è specifica solo sulla moda e deve saper selezionare l'oggetto di interesse.
 - formato:.jpeg
-- volume: 
+- volume: 7,07 MB
 
 - aggiunta del file **'LICENSE'** nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal. Tutti possono avere libero accesso al mio progetto e i suoi dati essendo che nelle sorgenti da cui le ho prelevate sono ad accesso ed uso libero.
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain).
