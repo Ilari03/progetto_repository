@@ -29,14 +29,13 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
 - aggiunta del file **'LICENSE'** nel mio repository per il progetto d'esame selezionando CC0 1.0 Universal. Tutti possono avere libero accesso al mio progetto e i suoi dati essendo che nelle sorgenti da cui le ho prelevate sono ad accesso ed uso libero.
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain).
 
-### 01-12-26
+### 10-12-26
 - creazione della _moda_tabella_metadata (csv)_ in confronto con il Dublin Core su google sheets.
 1. ho creato la tabella su google sheet
 2. ho selezionato i metadati di interesse sull'immagine, confrontando con i metadati nel google sheets template di CollectionBuilder (obbligatori) e spiegando i rispettivi valori per chiarire la tabella dei dati
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane, quindi la lingua è per tutte l'italiano
 4. per il _subject_id_ ho scelto Wikidata perchè Nuovo Soggettario mi trovava meno risultati rispetto a _tema_id_ dove ho scelto di usare quest'ultimo
-  
-### 01-12-26
+
 - creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati.
 - RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto tutti presi da AMS Historica e dal sito della Biblioteca Nazionale Centrale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
 - **AMSHistorica**: [libero accesso ed utilizzo]  (https://historica.unibo.it/info/end-user-agreement)
