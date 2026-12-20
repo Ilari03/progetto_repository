@@ -30,13 +30,13 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
 - aggiunta riferimento ai diritti e licenze nel mio file README e scelto per i _metadata_ il CC0 (Public Domain).
 
 ### 10-12-26
-- creazione della _moda_tabella_metadata (csv)_ in confronto con il Dublin Core su google sheets.
+- creazione della _moda_metadati (csv)_ in confronto con il Dublin Core su google sheets.
 1. ho scaricato la tabella 'Metadata template' di CollectionBuilder su google sheet
 2. ho selezionato i metadati di interesse sull'immagine, confrontando con i metadati nel google sheets template di CollectionBuilder (obbligatori) e spiegando i rispettivi valori per chiarire la tabella dei dati
 3. ho escluso il metadato "lenguage" perchè il mio prototipo è solo sullo studio di immagini di riviste italiane, quindi la lingua è per tutte l'italiano
 4. per il _subject_id_ ho scelto Wikidata perchè Nuovo Soggettario mi trovava meno risultati rispetto a _tema_id_ dove ho scelto di usare quest'ultimo
 
-- creazione della _moda_tabella_dati (csv)_ su modello della tabella dei metadati e del template di CollectionBuilder.
+- creazione della _moda_dati (csv)_ su modello della tabella dei metadati e del template di CollectionBuilder.
 - RIGHTS DOCUMENTATION: ho verificato di poter usare liberamente i dati e le immagini per il mio progetto tutti presi da AMS Historica e dal sito della Biblioteca Nazionale Centrale di Roma, ed entrambe hanno l'uso libero dei dati CC0, ed io ho citato nella tabella dei dati in _source_ l'URL della fonte da cui ho preso i materiali ed in _relation_ l'URL del proprietario per citarne l'attribuzione:
 - **AMSHistorica**: [libero accesso ed utilizzo]  (https://historica.unibo.it/info/end-user-agreement)
 - **Biblioteca Nazionale Centrale di Roma**: [libero accesso ed utilizzo ma citando attribuzione] (http://digitale.bnc.roma.sbn.it/tecadigitale/licenzeuso)
@@ -62,8 +62,8 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 - ho raccolto le immagini in formato .jpeg e le ho caricate in _objects_
   
 ###  -12-26
-- ho scaricato e importato il file **moda_tabella_metadata.csv** su GitHub in 
-- ho scaricato e importanto il file **moda_tabella_dati.csv** su GitHub in
+- ho scaricato e importato il file **moda_metadati.csv** su GitHub in 
+- ho scaricato e importanto il file **moda_dati.csv** su GitHub in
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
 Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
