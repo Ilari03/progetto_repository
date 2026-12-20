@@ -45,7 +45,7 @@ Ipoteticamente il progetto potrebbe essere ampliato anche con riviste dell'Ottoc
 - per le rispettive immagini della moda ho riempito i campi con i valori corrispondenti alle colonne:
 1. per i campi in cui il valore non è conosciuto ho inserito N/A (not avaiable). Purtroppo anche se le riviste sono moderne non è possibile sempre avere accesso a tutti i dati e mancando una catalogazione non sono riuscita a verificarne altri
 2. per i campi nella colonna _colore_ il valore B/N significa 'bianco e nero' per le immagini non a colori
-- creazione del _diagramma E/R_ per stabilire le relazioni tra i metadati.
+
 
 ### 14-12-26
 - Ho aggiunto il file 'About.md' con la descrizione del mio sito: la domanda di ricerca e a cosa serve, specificate anche in questo file.
@@ -60,6 +60,9 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 ### 19-12-26
 - ho scaricato e importato il file **mini_dmp.md** su Github e ho compilato la tabella
 - ho raccolto le immagini in formato .jpeg e le ho caricate in _objects_
+
+### 20-12-2026
+- ho creato su draw.io il **Diagramma E/R** con le relazioni dei degli attributi dei miei dati e l'ho caricato nel mio repository
   
 ###  -12-26
 - ho scaricato e importato il file **moda_metadati.csv** su GitHub in 
