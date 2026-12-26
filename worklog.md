@@ -3,7 +3,7 @@ Worklog che integra il Data Menagement Plan per il progetto d'esame in _Informat
 
 Il progetto è stato svolto singolarmente da **Ilaria Bucci**, matr. n. 0001222090, laurea magistrale in Beni archeologici, artistici e del paesaggio, curriculum: storico-artistico.
 
-Last updated:
+Last updated: 26-12-2026
 
 ### 01-12-26
 - creazione del mio _repository_ per i file del mio progetto d'esame basato sul template GitHub template repository for CollectionBuilder.
@@ -71,7 +71,6 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 - ho modificato le colonne in _data/config-metadata.csv per aggiungere quelle personali
 - ho cambiato la foto del banner del sito in theme.yml, featured_image: IMG014
 - ho creato il mio sito: settings, pages, main e roots, save. Link:  https://ilari03.github.io/progetto_repository/
-
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
 Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
