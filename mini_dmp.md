@@ -4,9 +4,9 @@ Mini data management plan per il mio progetto, per informazioni più approfondit
 
 **Project:** _Le immagini della moda._
 
-**Group members:** _Ilaria Bucci_
+**Group members:** _Ilaria Bucci_ 
 
-**Last updated:** _DD/MM/YYYY_
+**Last updated:** 26-12-2026
 
 ## 1. Which data will we use?
 Type: immagini digitali della moda delle riviste storiche italiane Dea e Lidel, tabelle di dati e metadati, diagramma E/R
@@ -22,9 +22,7 @@ I dati sono stati documentati secondo la loro descrizione, il loro creatore, il 
 README e worklog.md sono nel _progetto_repository_ su GitHub.
 
 ## 4. How will we preserve it?
-Durante il progetto tutti i dati sono contenuti nel mio dispositivo, nel repository _progetto_repository_ di GitHub e sul sito creato con Collectionbuilder.
-
-What happens if a source website disappears. Who could pick the project up later (the afterlife).
+Durante il progetto tutti i dati sono contenuti nel mio dispositivo, nel repository _progetto_repository_ di GitHub e sul sito creato con Collectionbuilder. Ho creato il collegamento su Zenodo per preservare i dati del mio progetto.
 
 ## 5. Who can access and use it, and how?
 - Text: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
