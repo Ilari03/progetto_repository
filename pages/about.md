@@ -1,27 +1,11 @@
----
-title: About
-layout: about
-permalink: /about.html
-# include CollectionBuilder info at bottom
-credits: true
-# Edit the markdown on in this file to describe your collection
-# Look in _includes/feature for options to easily add features to the page
----
+# Le immagini della moda
 
-{% include feature/jumbotron.html objectid="https://cdil.lib.uidaho.edu/images/palouse_sm.jpg" %}
+**Come cambia la rappresentazione degli abiti della moda nelle fotografie e nelle illustrazioni delle riviste italiane di DEA e LIDEL nel Novecento?** 
 
-{% include feature/nav-menu.html sections="About the Collection;About the About Page" %}
+Lo _stile_ e il _gusto_ della moda che si evolve in base all'arte e al volere degli spettatori e degli artisti che catturano l'attimo attraverso la macchina fotografica o l'illustrazione.
 
-## About the Collection
+Il sito seleziona le immagini della _moda italiana_ prelevandole dalle pagine delle riviste storiche italiane **Dea** (1933-1948) e **Lidel** (1919-1935), permettendo una ricerca mirata, veloce e immediata. Sono fotografie e illustrazioni in bianco e nero o a colori realizzate da fotografi e artisti, tra cui il celebre Renè Gruau, che mostrano abiti femminili e maschili per qualsiasi occasione.
 
-This site is generated using [CollectionBuilder-GH](https://collectionbuilding.github.io/gh/), a project to create a free and simple digital collection using [GitHub Pages](https://pages.github.com/) from: 
+In mancanza di una catalogazione specifica ed esclusiva sulle _immagini della moda_, questo sito si propone proprio di mostrare la selezione senza che l'interlocutore debba cercare, aprire e sfogliare l'intera rivista, escludendo le immagini non interessate per l'analisi.
 
-- a CSV of collection metadata
-- a folder of JPG images or PDF documents
-
-The template repository features four objects from the University of Idaho Library's [Digital Collections](https://www.lib.uidaho.edu/digital). 
-
-For full details of creating your own collection site, visit [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)!
-
-<!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
-{% include cb/about_the_about.md %} 
+L'**obiettivo** è permettere uno studio basato sul confronto, l'evoluzione e il cambiamento dello stile in maniera approfondita e senza distrazioni, adatta per chiunque sia curioso: studenti, appassionati, catalogatori, esperti di moda e design, professori e ricercatori.
