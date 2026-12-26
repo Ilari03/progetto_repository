@@ -1,0 +1,31 @@
+field,definition,DC equivalent,required,value rule,value source,example
+objectid,id univoco dell'immagine,identifier,si,IMG + tre cifre,N/A,IMG001
+filename,nome del file dell'immagine (nella cartella objects),identifier,si,IMG + tre cifre + .jpeg,N/A,IMG001.jpeg
+title,nome dell'immagine,title,si,testo libero o N/A se ignoto,N/A,Impermeabili Pirelli
+creator,artista che ha creato l'immagine,creator,si,testo libero o N/A se ignoto,N/A,N/A
+creatorid,id univoco dell'artista,identifier,si,Qnnn o N/A se non esiste,Wikidata,N/A
+date,anno di creazione,date,si,aaaa,N/A,1940
+date_range,data specifica di creazione,date,si,aaaa-mm-dd,N/A,1940-02-18
+type,tipologia dell'immagine,type,si,testo libero,N/A,illustrazione
+typeid,id univoco della tipologia,identifier,si,nnnn,Nuovo Soggettario,7878
+subject,soggetto dell'immagine,subject,si,testo libero,N/A,impermeabile
+subjectid,id univoco del soggetto,identifier,si,Qnnn o N/A se non esiste,Wikidata,Q3796839
+pagina,pagina della rivista in cui è collocata l'immagine,identifier,si,p.n o pp.n-n,N/A,p.6
+description,breve descrizione dell'immagine,description,si,testo libero,N/A,pubblicità sugli impermeabili Pirelli per tutta la famiglia
+format,formato dell'immagine,format,si,image/jpeg,N/A,image/jpeg
+colore,colore dell'immagine,N/A,si,B/N o testo libero,N/A,B/N
+tema,tema dell'immagine,N/A,si,testo libero,N/A,pubblicità
+temaid,id univoco del tema,identifier,si,nnnn,Nuovo Soggettario,1061
+rivista,nome della rivista che contiene l'immagine,title,si,testo libero,N/A,Dea
+rivistaid,id univoco della rivista,identifier,si,Qnnn o N/A se non esiste,Wikidata,N/A
+coverage_rivista,arco temporale della rivista,coverage,si,aaaa-aaaa,N/A,1933-1948
+language,lingua della rivista,language,no,,,
+publisher,ente che rende pubblica l'immagine,publisher,si,testo libero,N/A,Biblioteca Nazionale Centrale
+location,città dove si trova l'ente ,N/A,si,testo libero,N/A,Roma
+locationid,id univoco del luogo,identifier,si,nnnn,GeoNames.org,3169070
+latitude,latitudine del luogo del publisher,N/A,si,n.nnnn,GeoNames.org,41.89193
+longitude,longitudine del luogo del publisher,N/A,si,n.nnnn,GeoNames.org,12.51133
+source,risorsa da cui proviene l'immagine,source,si,URL,N/A,http://digitale.bnc.roma.sbn.it/tecadigitale/visore/#/main/viewer?idMetadato=7901459&type=bncr
+relation,risorsa collegata all'immagine,relation,si,URL,N/A,http://digitale.bnc.roma.sbn.it/tecadigitale/
+rights,diritti sull'immagine,rights,si,testo libero,N/A,© 2019 B.N.C.R Tutti i diritti riservati
+rightsstatement,tipo di licenza sull'utilizzo dei dati dell'immagine,rights,si,testo libero,N/A,"Accesso libero gratuito, licenza CC BY-NC-SA 4.0"
