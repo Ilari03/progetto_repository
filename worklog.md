@@ -64,9 +64,11 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 ### 20-12-2026
 - ho creato su draw.io il **Diagramma E/R** con le relazioni dei degli attributi dei miei dati e l'ho caricato nel mio repository
   
-###  -12-26
-- ho scaricato e importato il file **moda_metadati.csv** su GitHub in 
-- ho scaricato e importanto il file **moda_dati.csv** su GitHub in
+### 26-12-26
+- ho scaricato e importato il file **moda_metadati.csv** su GitHub nel repository
+- ho scaricato e importato il file **moda_dati.csv** su GitHub in _data. La tabella è stata controllata su Openrefine.
+- ho collegato la tabella Moda_dati.csv nel file _config.yml e cambiato i vari parametri per le intestazioni del sito
+- ho modificato le colonne in _data/config-metadata.csv per aggiungere quelle personali
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
 Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
