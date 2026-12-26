@@ -29,7 +29,7 @@ Laurea Magistrale in Beni archeologici artistici e del paesaggio **storia dell'a
 - Images and other third-party material belong to their holders,
   see the relevant section. (specificate anche nel file _worklog.md_ nella sezione in data _01-12-2026_)
 ## DOI
-
+https://doi.org/10.5281/zenodo.25665350
 ## GenIA Disclosure
 Questo progetto digitale non è stato realizzato con il supporto dell'AI. 
 
