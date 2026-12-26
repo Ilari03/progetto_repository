@@ -69,6 +69,9 @@ Ho deciso di non impiegare l'uso dell'IA, perchè i dati erano già tutti dispon
 - ho scaricato e importato il file **moda_dati.csv** su GitHub in _data. La tabella è stata controllata su Openrefine.
 - ho collegato la tabella Moda_dati.csv nel file _config.yml e cambiato i vari parametri per le intestazioni del sito
 - ho modificato le colonne in _data/config-metadata.csv per aggiungere quelle personali
+- ho cambiato la foto del banner del sito in theme.yml, featured_image: IMG014
+- ho creato il mio sito: settings, pages, main e roots, save. 
+
 - creazione e aggiunta del DOI del mio Zenodo record nel README.md
 
 Le tabelle, prima e durante la progettazione, sono state conservate sul mio account di goggle drive, così come il diagramma E/R, mentre le immagini nella cartella sul mio computer 'foto per progetto'.
