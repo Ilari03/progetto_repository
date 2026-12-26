@@ -2,14 +2,22 @@ field,display_name,browse_link,external_link
 title,Title,
 creator,Creator,
 date,Date Created,
+date_range,Data completa,
 description,Description,
 subject,Subjects,true
+pagina,Pagina,
 location,Location
 latitude,Latitude
 longitude,Longitude
 source,Source
-identifier,Source Identifier,,
+identifier,Source Identifier,
 type,Type,
 format,Format,
+colore,Colore,
+tema,Tema,
+rivista,Rivista,
+coverage_rivista,Periodo della rivista,
+publisher,Ente,
+relation,Risorsa collegata,true
 rights,Rights,
-rightsstatement,Rights Statement,,true
+rightsstatement,Rights Statement,true
