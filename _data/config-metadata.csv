@@ -4,12 +4,8 @@ creator,Creator,
 date,Date Created,
 date_range,Data completa,
 description,Description,
-subject,Subjects,true
+subject,Subjects,
 pagina,Pagina,
-location,Location
-latitude,Latitude
-longitude,Longitude
-source,Source
 identifier,Source Identifier,
 type,Type,
 format,Format,
@@ -18,6 +14,10 @@ tema,Tema,
 rivista,Rivista,
 coverage_rivista,Periodo della rivista,
 publisher,Ente,
+location,Location
+latitude,Latitude
+longitude,Longitude
+source,Source,true
 relation,Risorsa collegata,true
 rights,Rights,
 rightsstatement,Rights Statement,true
